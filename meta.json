@@ -1,0 +1,53 @@
+{
+ "id": "w279",
+ "repo": "ikkyusojun-ryuenzu",
+ "repository": "https://github.com/boku-kai/ikkyusojun-ryuenzu",
+ "title": "一休宗純 柳燕図",
+ "writer": "一休宗純",
+ "script": "",
+ "era": "室町",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Ikky%C5%AB_S%C5%8Djun_-_Calligraphy_with_Willow_and_Swallows_-_2015.463_-_Cleveland_Museum_of_Art.tif",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Ikky%C5%AB_S%C5%8Djun_-_Calligraphy_with_Willow_and_Swallows_-_2015.463_-_Cleveland_Museum_of_Art.tif",
+   "width": 2718,
+   "height": 7940,
+   "license": "CC0",
+   "artist": "Ikkyū Sōjun",
+   "credit": "https://clevelandart.org/art/2015.463",
+   "description": "The jumbled, even raucous appearance of this hanging scroll is no accident; the scratchy willow trunk—a single, carefully modulated brushstroke for most of its length—has been portrayed with an eye toward amplifying the structure and the ink values of the Chinese characters arranged in file next to ",
+   "date": "1400sdate QS:P571,+1400-00-00T00:00:00Z/8"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w279",
+   "title": "一休宗純 柳燕図 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Ikky%C5%AB_S%C5%8Djun_-_Calligraphy_with_Willow_and_Swallows_-_2015.463_-_Cleveland_Museum_of_Art.tif",
+   "credit": "Wikimedia Commons 「Ikkyū Sōjun - Calligraphy with Willow and Swallows - 2015.463 - Cleveland Museum of Art.tif」 Ikkyū Sōjun / CC0",
+   "frames": [
+    {
+     "file": "books/cm-w279/images/001.jpg",
+     "thumb": "books/cm-w279/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 2718,
+     "height": 7940,
+     "rect": [
+      90,
+      125,
+      1760,
+      7615
+     ]
+    }
+   ]
+  }
+ ]
+}
